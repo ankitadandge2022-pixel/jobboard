@@ -1,0 +1,94 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f8f9fa;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#0d6efd;
+color:white;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.post-btn{
+background:#ffc107;
+border:none;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.hero{
+text-align:center;
+padding:120px 20px;
+background:linear-gradient(135deg,#0d6efd,#6f42c1);
+color:white;
+}
+
+.hero h1{
+font-size:45px;
+margin:10px 0;
+}
+
+.search-box{
+margin-top:30px;
+}
+
+.search-box input,
+.search-box select{
+padding:10px;
+margin:5px;
+width:180px;
+border-radius:5px;
+border:1px solid gray;
+}
+
+.search-box button{
+padding:10px 20px;
+background:#ffc107;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.jobs{
+text-align:center;
+padding:50px;
+}
+
+.job-card{
+background:white;
+display:inline-block;
+width:250px;
+margin:15px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.job-card button{
+background:#0d6efd;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#212529;
+color:white;
+margin-top:30px;
+}
